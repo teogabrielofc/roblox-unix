@@ -40,6 +40,10 @@ fizzbuzz.js  readme.txt
 | `RobloxUnix.rbxlx` | lugar pronto, com kernel/DTB embutidos |
 | `tools/build-place.js` | reconstrói o `.rbxlx` a partir de `src/` |
 
+## Screenshots
+
+![Gameplay do Linux rodando no Roblox](art/gameplay.png)
+
 ## Limites
 - Sem MMU (o kernel é *nommu*, igual ao original).
 - Boot lento por ser emulação em Luau (~0,7-1 M instr/s).
