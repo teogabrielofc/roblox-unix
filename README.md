@@ -1,5 +1,7 @@
 # Roblox Unix
 
+**Jogue agora:** [RV32 — Linux de verdade](https://www.roblox.com/games/80836083052763)
+
 **Linux 6.1.14 (RISC-V, nommu) rodando dentro do Roblox.**
 
 Um emulador **RV32IMA + Zicsr** escrito do zero em Luau, com CLINT, UART 16550 e SYSCON,
