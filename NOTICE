@@ -1,0 +1,16 @@
+Third-party components
+======================
+
+Linux kernel image (src/rom.bin)
+- Linux 6.1.14mini-rv32ima, licenciado sob GPL-2.0.
+- Extraido do projeto Linux-On-Scratch (Its-Jakey):
+  https://github.com/Its-Jakey/Linux-On-Scratch
+- O binario e redistribuido sem modificacoes. O codigo-fonte do kernel
+  esta disponivel nos repositorios upstream do Linux e do build acima.
+
+Device tree (src/dtb.bin)
+- default64mbdtb do mini-rv32ima (cnlohr), usado como referencia de layout:
+  https://github.com/cnlohr/riscv_emufun
+
+O emulador RV32IMA em Luau (src/RV32.lua) e o terminal (src/Terminal.lua)
+sao originais deste projeto, sob licenca MIT (veja LICENSE).
